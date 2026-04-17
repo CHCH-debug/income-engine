@@ -1,0 +1,15 @@
+{
+  "name": "income-engine",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Local-first public-lead pipeline for a narrow info-monitoring service offer.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "daily": "node ./scripts/run-daily.mjs",
+    "update-status": "node ./scripts/update-status.mjs"
+  }
+}
+

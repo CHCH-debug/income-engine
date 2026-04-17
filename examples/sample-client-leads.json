@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-04-17T09:00:00.000Z",
+  "sourceCount": {
+    "remoteInfo": 1,
+    "remoteChina": 1,
+    "merged": 2
+  },
+  "leads": [
+    {
+      "id": "sample-ecommerce-signal",
+      "sourceSite": "remote-info.cn",
+      "listingUrl": "https://remote-info.cn/jobs/example-1",
+      "externalUrl": "https://example.com/jobs/ecommerce-ops",
+      "title": "电商运营负责人",
+      "company": "South Bay Commerce",
+      "sourceLabel": "remote-info",
+      "postedText": "2026-04-17",
+      "summary": "负责竞品分析、活动跟进、商品更新和价格策略。",
+      "labels": [
+        "电商",
+        "运营",
+        "竞品"
+      ],
+      "score": 63,
+      "scoreReasons": [
+        "segment:ecommerce:4",
+        "buyer:2",
+        "positive:4",
+        "source-link"
+      ],
+      "recommendedAction": "today-send-message",
+      "segmentId": "ecommerce",
+      "segmentLabel": "电商/品牌操盘手",
+      "pain": "竞品价格、活动、上新、评价异常",
+      "valueLine": "我帮你把竞品价格、活动、上新、评价异常自动盯住，有变动立刻推送。",
+      "contactHint": "先去 BOSS 或脉脉搜 South Bay Commerce，优先找电商运营或老板本人。",
+      "whyNow": "团队已经在高频处理竞品和活动信息，适合先试一个窄范围监控。"
+    },
+    {
+      "id": "sample-recruiting-signal",
+      "sourceSite": "remote-china.top",
+      "listingUrl": "https://remote-china.top/jobs/example-2",
+      "externalUrl": "https://example.com/jobs/recruiting-lead",
+      "title": "招聘负责人",
+      "company": "Signal Talent Studio",
+      "sourceLabel": "remote-china",
+      "postedText": "2026-04-16",
+      "summary": "负责招聘流程、岗位发布、薪资策略和候选人沟通。",
+      "labels": [
+        "招聘",
+        "HRBP",
+        "岗位"
+      ],
+      "score": 54,
+      "scoreReasons": [
+        "segment:recruiting:4",
+        "buyer:2",
+        "positive:3",
+        "source-link"
+      ],
+      "recommendedAction": "today-manual-check",
+      "segmentId": "recruiting",
+      "segmentLabel": "招聘负责人/小猎头/创始人助理",
+      "pain": "同行岗位、薪资、JD 变化",
+      "valueLine": "我帮你自动盯同行在招什么岗位、薪资怎么改、JD 有没有变化。",
+      "contactHint": "先去 BOSS 或脉脉搜 Signal Talent Studio，优先找招聘负责人或 HRBP。",
+      "whyNow": "团队正在处理招聘相关需求，说明他们对岗位和薪资变化高度敏感。"
+    }
+  ]
+}
